@@ -1,0 +1,4 @@
+local args = {
+	1234567899993455
+}
+game:GetService("ReplicatedStorage"):WaitForChild("GiveWindCash"):FireServer(unpack(args))
